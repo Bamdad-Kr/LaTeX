@@ -1,0 +1,53 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage{amsthm}
+
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{coroll}{Corollary}[section]
+
+\theoremstyle{definition}
+\newtheorem{defn}{Definition}[section]
+\newtheorem{exm}{Example}[section]
+
+\theoremstyle{remark}
+\newtheorem{rem}{Remark}[section]
+
+
+\begin{document}
+\section{Primes}
+
+\begin{defn}\label{prime}
+An integer greater than 1 is called a \textbf{prime number} , or simply a \textbf{prime}, if its only positive divisors are 1 and itself.
+\end{defn}
+
+\begin{defn}\label{comp}
+An integer greater than 1 that is not a prime is termed \textbf{composite}.
+\end{defn}
+
+\begin{rem}
+According to Definition \ref{prime} and \ref{comp}, the integer 1 is neither prime nor composite.
+\end{rem}
+
+\begin{exm}\hfill
+\begin{enumerate}
+	\item The integers 2, 3, 5 and 7 are primes.
+	\item The integers 4, 6, 8 and 9 are composite.
+\end{enumerate}
+\end{exm}
+
+\begin{thm}
+Every positive integer greater than 1 is either a prime or a product of primes; this representation is unique, apart from the order in which the factors occur.
+\end{thm}	
+
+\begin{coroll}
+Any integer greater than one can be expressed in exactly one way as a product of powers of prime numbers, where the primes are listed in increasing order and each exponent is a positive integer.
+\end{coroll}
+
+\noindent
+%\includegraphics[width=\textwidth]{Proc7}
+
+\noindent
+\rule{\textwidth}{2pt}	
+	
+\end{document}

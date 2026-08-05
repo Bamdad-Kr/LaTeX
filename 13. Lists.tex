@@ -1,0 +1,48 @@
+ \documentclass[12]{article}
+ 
+ 
+ \title{\bf Lists in \LaTeX}
+ \author{}
+ \date{}
+ 
+ \begin{document}
+ \maketitle
+ \LaTeX{} has three types of default lists:
+ 
+ \begin{enumerate}
+ 	\item enumerate
+ 	\begin{enumerate}
+ 		\item enumerate
+ 		\item itemize
+ 		\begin{enumerate}
+ 			\item enumerate
+ 			\item itemize
+ 			\item description
+ 		\end{enumerate}
+ 		\item description
+ 	\end{enumerate}
+ 	\item itemize
+ 	\item description
+ \end{enumerate}
+ \begin{itemize}
+ 	\item enumerate
+	\item itemize
+	\item description
+ \end{itemize}
+ \begin{description}
+  	\item [enumerate:] Uses numbers to provide lists.
+ 	\item [itemize:] Uses items to blah blah blah.
+	\item [description:] \hfill
+	\begin{enumerate}
+		\item enumerate
+		\item itemize
+		\item description
+	\end{enumerate}
+ \end{description}
+ \begin{itemize}
+ 	\item[$\ast$] enumerate
+ 	\item[$\ast$] itemize
+ 	\item[$\ast$] description
+ \end{itemize}
+ 
+ \end{document}

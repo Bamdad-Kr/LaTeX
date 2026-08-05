@@ -1,0 +1,31 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage{amsthm}
+
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}[section]
+
+\begin{document}
+	
+	\section{Introductory Results about Sets}
+	
+	\begin{thm}
+		If two sets of subsets of each other, then they are equal.
+	\end{thm}
+	\begin{thm}
+		The intersection of two sets is a subset of both of them.
+	\end{thm}
+	
+	
+	\section{The Russell Paradox and its Consequences}
+	
+	\begin{thm}\label{russ}
+		There does not exist a set of all sets.
+	\end{thm}
+	\begin{thm}
+		The collection that consists of all sets os not itself a set.
+	\end{thm}
+	
+According to Theorem \ref{russ} if $A$ is a set, there exists a set $B$ which does not belong to $A$.
+	
+\end{document}

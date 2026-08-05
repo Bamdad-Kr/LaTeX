@@ -1,0 +1,64 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage{amsthm}
+
+\theoremstyle{definition}
+\newtheorem{defn}{Definition}[section]
+
+\theoremstyle{plain}
+\newtheorem{lem}{Lemma}[section]
+\newtheorem{prop}{Proposition}[section]
+\newtheorem{coroll}{Corollary}[section]
+
+\theoremstyle{remark}
+\newtheorem{rem}{Remark}[section]
+
+
+\begin{document}
+\tableofcontents
+
+\section{Convergent Sequences}
+\begin{defn}
+	A {\it sequence of real numbers} is a function whose domain is the set of all positive integers and whose codomain is the set of real numbers.
+\end{defn}
+
+\begin{rem}
+A sequence contrasts with a set in two aspects:
+\end{rem}
+\begin{description}
+	\item[\bf Order:] In a sequence the order of terms matters but in a set it does not. Swapping two entries creates a new sequence, whereas a set remains unchanged.
+	\item[\bf Repetition:] A sequence may contain repeated terms, and changing the multiplicity changes the sequence. A set, however, treats repeated
+	elements as a single occurrence.
+\end{description}
+
+The above two properties are hidden.
+
+\begin{defn}
+A sequence of real numbers is called convergent if it satisfies the following conditions:
+\begin{itemize}
+	\item there exists a real number $L$, called the {\it limit} of the sequence;
+	\item for every positive real number epsilon, there exists a positive integer $N$ such that for all positive integer $n$ greater than or equal to $N$ , the distance between the $n$-th term and $L$ is smaller than epsilon.
+\end{itemize}
+\end{defn}
+
+\begin{lem}
+The limit of a convergent sequence is unique.
+\end{lem}
+
+
+
+\section{Properties of Convergent Sequences}
+\begin{prop}\label{prp}
+Every convergent sequence is bounded. That is, there exists a
+positive real number M such that the absolute value of every term of the sequence is at most M .
+\end{prop}
+
+\begin{flushleft}
+Proposition \ref{prp} yields the following:
+\end{flushleft}
+
+\begin{coroll}
+If a sequence is not bounded, then it cannot be convergent.
+\end{coroll}
+
+\end{document}

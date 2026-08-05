@@ -1,0 +1,102 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage{amsthm}
+
+\theoremstyle{definition}
+\newtheorem{defn}{Definition}[section]
+
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{coroll}{Corollary}[section]
+\newtheorem*{lem}{Lemma}
+
+\theoremstyle{remark}
+\newtheorem{rem}{Remark}[section]
+
+
+\begin{document}
+\tableofcontents
+\listoffigures	
+\listoftables	
+\section{An Overview of Depression and Anxiety}
+\begin{defn} \textbf{Depression} is a common but serious mood disorder characterized by persistent sadness, loss of interest or pleasure in activities, and a range of cognitive and physical symptoms (e.g., fatigue, changes in sleep or appetite, difficulty concentrating).
+\end{defn}
+
+\begin{rem}
+To meet clinical criteria, the above symptoms must last at least two weeks and cause significant distress or impairment in daily functioning.
+\end{rem}
+
+
+\begin{defn}
+\textbf{Anxiety} is a persistent feeling of worry, nervousness, or unease about uncertain outcomes, often accompanied by physical tension, restlessness, and avoidance of perceived threats.
+\end{defn}
+\subsection{Primes}
+\begin{defn}
+An integer greater than 1 is called a prime number, or simply a prime, if its only positive divisors are 1 and itself.
+\end{defn}
+\begin{coroll}
+Any integer greater than one can be expressed in exactly one way as a product of powers of prime numbers, where the primes are listed in increasing order and each exponent is a positive integer.
+\end{coroll}
+
+\section{Monotone Functions}
+\begin{defn} \hfill
+\begin{itemize}
+	\item An \textbf{increasing function} is a real function for which the output value increases whenever the input value increases.
+	\item A \textbf{decreasing function} is a real function for which the output value decreases whenever the input value increases.
+	\item A \textbf{monotone function} is a real function which is increasing or decreasing. A \textbf{strictly monotone function} is a monotone function which is injective.
+\end{itemize}
+\end{defn}
+
+\begin{thm}\label{thm}
+Every injective continuous function defined on a nontrivial interval is strictly monotone.
+\end{thm}
+
+\begin{lem}
+The limit of a convergent sequence is unique.
+\end{lem}
+
+\begin{rem}
+Note that Theorem \ref{thm} relies on two main hypotheses:
+\begin{enumerate}
+\item injectivity,
+\item continuity.
+\end{enumerate}
+\end{rem}
+
+\section{Tables in \LaTeX}
+\begin{center}
+\begin{tabular}{l|c|c|c}
+
+\textbf{Course} & Calculus I & Calculus II & Algebra\\
+\hline
+\textbf{Grade}  & 17.45 & 18.9 & 19.25 \\
+\end{tabular}
+\end{center}
+
+\subsection{Tabular or Table?}
+\begin{table}[h]
+\centering	
+	\begin{tabular}{l|c|c}
+	Course & Calculus I & Calculus II\\
+	\hline
+	Grade & 17.45 & 18.9\\
+	\hline
+	Section & 1 & 4\\
+	\end{tabular}
+\caption{Scores list.}
+\end{table}
+
+\section{Jellyfish Image}
+This is a \textsc{beautiful jellyfish}\footnote{It's not toxic.}:
+\begin{figure}[h]\centering
+\includegraphics[scale=0.15]{jellyfish}
+\caption{Jelly jelly lady.}
+\end{figure}
+
+\begin{flushright}
+Bamdad Keshtkar
+\end{flushright}
+
+
+\end{document}
+

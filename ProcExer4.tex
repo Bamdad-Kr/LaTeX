@@ -1,0 +1,65 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx}
+\usepackage{amsthm}
+
+\theoremstyle{plain}
+\newtheorem{thm}{Theorem}[section]
+\newtheorem{cnj}{Conjecture}[section]
+
+\theoremstyle{definition}
+\newtheorem{defn}{Definition}[section]
+\newtheorem{exmp}{Example}[section]
+
+
+\begin{document}
+\section{Perfect Numbers}
+\begin{defn}
+A {\bf perfect number} is a positive integer that is equal to the
+sum of its proper positive divisors.
+\end{defn}
+
+
+\begin{exmp}
+The number six has the following proper divisors:
+\begin{itemize}
+	\item 1,
+	\item 2,
+	\item 3.
+\end{itemize}
+Their sum is six, so six is a perfect number.
+\end{exmp}
+\begin{exmp} The following table determines which of the positive integers from 1 to 7 are perfect numbers:
+\end{exmp}
+\begin{table}[h]
+\begin{tabular}{|c|c|c|}
+\hline
+\bf Number & \bf Sum of the proper positive divisors & \bf Perfect Number? \\
+\hline
+1 & 0 & No\\
+2 & 1 & No\\
+3 & 1 & No\\
+4 & 3 & No\\
+5 & 1 & No\\
+6 & 6 & Yes\\
+7 & 1 & No\\
+\hline
+\end{tabular}
+\caption{Perfect number test for integers 1–7}
+\end{table}
+\subsection{Characterizing perfect numbers}
+\begin{thm} \label{thm}
+An even number is perfect if and only if it can be written as a product of a power of 2 and a prime that is one less than twice that power of two.
+\end{thm}
+\flushleft Theorem \ref{thm} above is the famous {\bf Euclid–Euler theorem}\footnote{Euclid (fl. c. 300 BC) was an ancient Greek mathematician and Leonhard Euler (1707–1783) was a Swiss mathematician.} on ``even perfect numbers."
+
+\begin{cnj}
+No odd perfect number exists. Research has revealed necessary conditions for any hypothetical odd perfect number:
+
+\begin{enumerate}
+\item it must have at least nine distinct prime factors,
+
+\item it must be larger than ten to the power of fifteen hundred.
+\end{enumerate}
+\end{cnj}
+	
+\end{document}
