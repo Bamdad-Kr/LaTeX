@@ -1,11 +1,8 @@
-## Introductory LaTeX Course Assignments
+### Introductory LaTeX Course Assignments
 
-This repository documents my journey learning LaTeX through Introductory LaTeX course (spring 2026). Each part contains practical exercises that build foundational LaTeX skills, from basic article structure to table formatting and proclamations. Both source files (`.tex`) and compiled PDFs are included for exercises and are almost organized by chapter or offline tutorial videos
+This repository documents my journey learning LaTeX through Introductory LaTeX course (spring 2026). Each part contains practical exercises that build foundational LaTeX skills, from basic article structure to table formatting and proclamations. Both source files (`.tex`) and compiled (`.pdf`)s are included for exercises and are almost organized by topics of offline tutorial videos.
 ---
-
-### 📋 Progress
-
-### 📚 Chapter Breakdown
+#### Learning Subjects
 
 | Chapter | Topic | Key Learnings | Exercise Focus |
 |---------|-------|---------------|----------------|
@@ -24,6 +21,6 @@ This repository documents my journey learning LaTeX through Introductory LaTeX c
 ![License](https://img.shields.io/badge/License-MIT-yellow)
 ![LaTeX](https://img.shields.io/badge/LaTeX-v2e-orange)
 
-#### 📁 Chapters' Structure
+#### Chapters' Structure
 + `.tex` files: LaTeX source code for review.
 + `.pdf` files: Compiled output for quick viewing.
